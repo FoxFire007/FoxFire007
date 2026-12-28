@@ -7,8 +7,9 @@
 <h2>📺 Certificados:</h2>
 
 - 📄 [Curso de Exel](Certificados/CursoExel.pdf)
-- 📄 [Fundamentos de Git](Certificados/git.pdf)
-- 📄 [HTML e CSS](Certificados/html_css.pdf)
+- 📄 [CNV](Certificados/certificado-comunicacao-nao-violenta.pdf)
+- 📄 [Diversidade](Certificados/certificado-diversidade-e-inclusao-introducao.pdf)
+- 📄 [Inteligencia Emocional](Certificados/Trilha_Inteligência_Emocional.pdf)
 
 <h2> 🤳 Connect with me:</h2>
 
