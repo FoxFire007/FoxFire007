@@ -6,6 +6,7 @@
 
 <h2>📺 Certificados:</h2>
 
+- 📄 [Projetos de Sistems de TI](Certificados/ProjetodeSistemasdeTI.pdf)
 - 📄 [Curso de Exel](Certificados/CursoExel.pdf)
 - 📄 [CNV](Certificados/certificado-comunicacao-nao-violenta.pdf)
 - 📄 [Diversidade](Certificados/certificado-diversidade-e-inclusao-uma-introducao.pdf)
