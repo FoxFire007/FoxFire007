@@ -5,8 +5,10 @@
 - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
 
 <h2>📺 Certificados:</h2>
- <b>[Curso de Python — Instituição](certificados/python.pdf) - [Fundamentos de Git — Instituição](Certifidos/inde)</b>
 
+- 📄 [Curso de Exel](Certificados/Exel.pdf)
+- 📄 [Fundamentos de Git](Certificados/git.pdf)
+- 📄 [HTML e CSS](Certificados/html_css.pdf)
 
 <h2> 🤳 Connect with me:</h2>
 
