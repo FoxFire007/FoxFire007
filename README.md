@@ -5,7 +5,8 @@
 - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
 
 <h2>📺 Certificados:</h2>
-- [How to get into Cybersecurity Starting From Zero](https://www.youtube.com/watch?v=a83ASGn_V_s)
+ <b>[Curso de Python — Instituição](certificados/python.pdf) - [Fundamentos de Git — Instituição](Certifidos/inde)</b>
+
 
 <h2> 🤳 Connect with me:</h2>
 
