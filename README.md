@@ -7,7 +7,7 @@
 <h2>📺 Certificados:</h2>
 
 - 📄 [Hardware e Software](Certificados/Hardware_Software.pdf)
-- 📄 [Projetos de Sistemas de TI](Certificados/Projetos_de_Sistemas.pdf)
+- 📄 [Projetos de Sistemas de TI](Certificados/Projetos_de_Sistemas_TI.pdf)
 - 📄 [HTML](Certificados/HTMLL.pdf)
 - 📄 [Curso de Exel](Certificados/CursoExel.pdf)
 - 📄 [CNV](Certificados/certificado-comunicacao-nao-violenta.pdf)
