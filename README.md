@@ -8,7 +8,7 @@
 
 - 📄 [Curso de Exel](Certificados/CursoExel.pdf)
 - 📄 [CNV](Certificados/certificado-comunicacao-nao-violenta.pdf)
-- 📄 [Diversidade](Certificados/certificado-diversidade-e-inclusao-introducao.pdf)
+- 📄 [Diversidade](Certificados/certificado-diversidade-e-inclusao-uma-introducao.pdf)
 - 📄 [Inteligencia Emocional](Certificados/Trilha_Inteligência_Emocional.pdf)
 
 <h2> 🤳 Connect with me:</h2>
