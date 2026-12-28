@@ -6,7 +6,7 @@
 
 <h2>📺 Certificados:</h2>
 
-- 📄 [Curso de Exel](Certificados/Exel.pdf)
+- 📄 [Curso de Exel](Certificados/CursoExel.pdf)
 - 📄 [Fundamentos de Git](Certificados/git.pdf)
 - 📄 [HTML e CSS](Certificados/html_css.pdf)
 
